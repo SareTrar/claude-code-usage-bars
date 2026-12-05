@@ -1,0 +1,7 @@
+{
+  "name": "usage-bars",
+  "version": "0.1.0",
+  "description": "Thin bars above the prompt: 5-hour usage, context window and weekly limit",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
